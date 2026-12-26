@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apps.cames.my.id/sitemap.xml
